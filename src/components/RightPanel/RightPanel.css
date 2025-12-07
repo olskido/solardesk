@@ -1,0 +1,19 @@
+.holdings {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.holding-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.candles {
+    height: 260px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

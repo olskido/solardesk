@@ -1,0 +1,25 @@
+.quick-swap {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    padding: 14px 18px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--purple), var(--accent));
+    color: white;
+    box-shadow: 0 14px 40px rgba(167, 139, 250, 0.18);
+    border: 0;
+    cursor: pointer;
+    z-index: 50;
+    transition: transform 0.2s;
+}
+
+.quick-swap:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+    .quick-swap {
+        right: 16px;
+        bottom: 16px;
+    }
+}

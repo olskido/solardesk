@@ -1,0 +1,89 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 18px;
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+    border-radius: 14px;
+    padding: 18px;
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(8px);
+}
+
+.big-balance {
+    font-size: 44px;
+    font-weight: 800;
+}
+
+.gain {
+    color: #34d399;
+    font-weight: 700;
+    margin-left: 12px;
+}
+
+.ai-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background: linear-gradient(90deg, rgba(167, 139, 250, 0.06), transparent);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 24px rgba(167, 139, 250, 0.06) inset;
+}
+
+.ai-left {
+    font-weight: 600;
+}
+
+.execute {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: 0;
+    background: linear-gradient(90deg, var(--purple), var(--accent));
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 8px 36px rgba(167, 139, 250, 0.18);
+    transform: translateY(0);
+    transition: transform 0.18s;
+}
+
+.execute:active {
+    transform: translateY(2px);
+}
+
+.donut {
+    width: 160px;
+    height: 160px;
+}
+
+.pnl {
+    height: 120px;
+}
+
+.trending {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.trending .coin {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.trending .coin:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

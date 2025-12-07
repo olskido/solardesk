@@ -1,0 +1,57 @@
+.connect-screen {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+    border-radius: 14px;
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(8px);
+}
+
+.connect-panel {
+    text-align: center;
+}
+
+.connect-btn {
+    padding: 18px 36px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, var(--purple), var(--accent));
+    border: 0;
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 16px 48px rgba(167, 139, 250, 0.14);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.connect-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 60px rgba(167, 139, 250, 0.2);
+}
+
+.muted {
+    opacity: 0.82;
+    margin-top: 12px;
+}
+
+.cta-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.cta-row button {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--glass-border);
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.cta-row button:hover {
+    background: rgba(255, 255, 255, 0.05);
+}

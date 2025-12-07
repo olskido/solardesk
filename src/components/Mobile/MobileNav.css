@@ -1,0 +1,23 @@
+.mobile-frame {
+    display: none;
+    max-width: 420px;
+    margin: 28px auto;
+}
+
+.mobile-cards {
+    display: flex;
+    overflow-x: auto;
+    border-radius: 12px;
+    gap: 12px;
+    padding-bottom: 10px;
+}
+
+.mobile-cards::-webkit-scrollbar {
+    height: 4px;
+}
+
+@media (max-width: 900px) {
+    .mobile-frame {
+        display: block;
+    }
+}
